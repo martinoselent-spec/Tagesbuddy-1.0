@@ -68,7 +68,8 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
 ## 4. Benachrichtigen
 - **E-Mail an den Nutzer selbst** (Gmail `send_message`, nur an die eigene
   Adresse) mit dem Briefing nach [`../vorlagen/briefing.md`](../vorlagen/briefing.md)
-  als `htmlBody`. Betreff: `☀️ Tagesbuddy <Wochentag, TT.MM.>: <n> dringend, <m> Fristen`
+  als `htmlBody`, mit Buttons „💬 In Claude bearbeiten“ bei Punkten mit Quelle
+  (Aufbau siehe Vorlage). Betreff: `☀️ Tagesbuddy <Wochentag, TT.MM.>: <n> dringend, <m> Fristen`
 - **Push:** Wenn es [DRINGEND]-Punkte gibt, den letzten Satz der Antwort so formulieren,
   dass er als Push-Nachricht taugt, z. B. „🔴 Heute: Anwaltstermin 10:30;
   Frist Widerspruch morgen“.
