@@ -37,7 +37,18 @@ erkennen und nicht doppelt anlegen.
   - verpasste wichtige Anrufe (Behörde, Gericht, Kanzlei, Arzt, bekannte Kontakte), Hinweis „Rückruf nötig?“
   - ausgehende Anrufe, die eine offene Aufgabe erledigen; die Aufgabe als „vermutlich erledigt“ markieren
   - unbekannte Auslandsnummern nur als Anzahl unter ⚠️ (vermutlich Werbung/Betrug)
-  Die komplette Liste nie ins Gedächtnis kopieren. SMS-Dateien werden nicht ausgewertet.
+  Die komplette Liste nie ins Gedächtnis kopieren.
+- **SMS/MMS (Handy):** Gleiche App, Dateien `sms-<Zeitstempel>.xml`. Format:
+  `<sms address date type(1 empfangen/2 gesendet) body contact_name>`; MMS-Text
+  steht in `<parts><part ct="text/plain" text=…>`. Relevant sind:
+  - Termine und Terminänderungen, die als „📌 Erinnerung“ in den Kalender kommen
+  - Fristen und Zahlungsaufforderungen von bekannten Absendern
+  - unbeantwortete persönliche Nachrichten, Hinweis „Antwort nötig?“
+  - **Smishing**, also falsche Bank-, Paket- oder Behörden-SMS mit Link, mit deutlicher Warnung unter ⚠️
+
+  Ignorieren: TAN-, OTP- und Bestätigungscodes, Mailbox-Hinweise („Anruf-Info“), Werbung und
+  Kreditangebote. **Codes, TANs und Passwörter nie übernehmen.** Für SMS gibt es
+  keine Entwürfe und keine Buttons. Heruntergeladene Kopien nach der Auswertung löschen.
 - **Google Drive:** in letzter Zeit geänderte Dateien (`list_recent_files`).
   Nur Dokumente mit möglichen Fristen lesen (Bescheide, Verträge, Widersprüche,
   Rechnungen, Schreiben von Behörden, Gerichten oder Anwälten).

@@ -18,9 +18,10 @@ Kurz, auf dem Handy in 60 Sekunden lesbar. Leere Abschnitte weglassen.
 - <Absender>: <Betreff> → <was zu tun ist>  [Entwurf liegt bereit]
   [💬 In Claude bearbeiten]   ← Button, siehe unten
 
-📞 ANRUFE
+📞 ANRUFE & SMS
 - <HH:MM> verpasst: <Name/Nummer> – Rückruf nötig?
 - <Aufgabe> vermutlich erledigt (Anruf am <TT.MM.>, <n> Min.) – bitte bestätigen
+- SMS von <Name>: <Kurzinhalt in eigenen Worten> – Antwort nötig?
 
 ✅ OFFENE AUFGABEN
 - <Top 5>
