@@ -18,6 +18,10 @@ Kurz, auf dem Handy in 60 Sekunden lesbar. Leere Abschnitte weglassen.
 - <Absender>: <Betreff> → <was zu tun ist>  [Entwurf liegt bereit]
   [💬 In Claude bearbeiten]   ← Button, siehe unten
 
+📞 ANRUFE
+- <HH:MM> verpasst: <Name/Nummer> – Rückruf nötig?
+- <Aufgabe> vermutlich erledigt (Anruf am <TT.MM.>, <n> Min.) – bitte bestätigen
+
 ✅ OFFENE AUFGABEN
 - <Top 5>
 

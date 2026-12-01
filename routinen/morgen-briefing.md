@@ -27,6 +27,17 @@ erkennen und nicht doppelt anlegen.
 - **Google Kalender:** Termine heute bis +14 Tage. Offene Einladungen
   (`responseStatus = needsAction`) merken.
 - **Outlook-Kalender:** Termine heute bis +14 Tage.
+- **Anrufliste (Handy):** Die Android-App „SMS Backup & Restore“ sichert die
+  Anrufliste regelmäßig als `calls-<Zeitstempel>.xml` nach Google Drive. Die
+  neueste Datei mit `download_file_content` holen (zu groß für
+  `read_file_content`) und lokal mit Python auswerten. Format:
+  `<call number duration(s) date(Unix-ms) type contact_name>`, `type`:
+  1 eingehend, 2 ausgehend, 3 verpasst, 4 Mailbox, 5 abgelehnt, 6 blockiert.
+  Auswerten:
+  - verpasste wichtige Anrufe (Behörde, Gericht, Kanzlei, Arzt, bekannte Kontakte), Hinweis „Rückruf nötig?“
+  - ausgehende Anrufe, die eine offene Aufgabe erledigen; die Aufgabe als „vermutlich erledigt“ markieren
+  - unbekannte Auslandsnummern nur als Anzahl unter ⚠️ (vermutlich Werbung/Betrug)
+  Die komplette Liste nie ins Gedächtnis kopieren. SMS-Dateien werden nicht ausgewertet.
 - **Google Drive:** in letzter Zeit geänderte Dateien (`list_recent_files`).
   Nur Dokumente mit möglichen Fristen lesen (Bescheide, Verträge, Widersprüche,
   Rechnungen, Schreiben von Behörden, Gerichten oder Anwälten).
