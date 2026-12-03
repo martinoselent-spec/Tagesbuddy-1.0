@@ -29,6 +29,10 @@ Kurz, auf dem Handy in 60 Sekunden lesbar. Leere Abschnitte weglassen.
 ⚠️ AUFFÄLLIG
 - <Phishing-Verdacht, Sicherheitsmeldungen, Widersprüche>
 
+🗄 ABGELEGT
+- <neuer Dateiname> → <Zielordner>   (Link auf die Kopie)
+  Falscher Ordner? Einfach in Drive verschieben.
+
 🗂 Was ich erledigt habe
 - <n> Fristen in den Kalender eingetragen, <m> Entwürfe angelegt, Gedächtnis aktualisiert
 ```

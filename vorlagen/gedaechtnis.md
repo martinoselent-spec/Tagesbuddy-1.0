@@ -32,4 +32,7 @@ Stand: <TT.MM.JJJJ HH:MM>  ·  Zuletzt verarbeitet: <ISO-Zeitstempel>
 
 7. NOTIZEN DES SEKRETÄRS
 - Muster, Vorlieben, Rückfragen an den Nutzer
+
+8. ABGELEGT (letzte 30 Tage)
+- <TT.MM.> <neuer Dateiname> – <Zielordner> – Quelle: <Drive-ID des Originals / Gmail-Message-ID / Outlook-Mail>
 ```

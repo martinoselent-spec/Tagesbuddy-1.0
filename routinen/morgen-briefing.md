@@ -80,11 +80,28 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
    Outlook `outlook_create_reply_draft`). Kurz, höflich, Sie-Form, mit
    Platzhaltern `[…]` für alles, was der Nutzer selbst entscheiden muss.
    **Niemals absenden.**
-4. **Gedächtnis aktualisieren:** Neues Google Doc `Tagesbuddy – Gedächtnis` im
+4. **Ablage:** Neue Dokumente werden als **Kopie** in die bestehende sortierte
+   Ablage des Nutzers in Drive gelegt (höchstens 15 pro Lauf). Originale werden nie
+   verschoben, umbenannt oder gelöscht.
+   - Quellen:
+     - neue Drive-Dateien, z. B. Scans, PDFs und Fotos von Dokumenten (keine privaten Fotos,
+       keine Handy-Backups, nichts aus dem Tagesbuddy-Ordner)
+     - Anhänge relevanter Gmail-Mails als Originaldatei (`download_gmail_attachment`, dann
+       `create_file` mit Dateiverweis)
+     - wichtige Outlook-Anhänge: Der Connector liefert nur Text, sie werden deshalb als
+       „(Textfassung aus Outlook)“ abgelegt
+   - Ziel: der tiefste passende Unterordner, im Zweifel „Sonstiges“. Archiv-, Dubletten- und
+     Telefon-Ordner sind tabu, neue Ordner werden nicht angelegt.
+   - Name: `JJJJ-MM-TT <Absender/Art> – <Inhalt kurz>.<Endung>`, ohne Steuer-ID,
+     Kontonummern o. Ä.
+   - Doppelte vermeiden: gleicher Name, gleiche Größe oder Eintrag im
+     Gedächtnis-Abschnitt „8. ABGELEGT“ bedeutet überspringen.
+   - Im Briefing steht jede Kopie im Abschnitt „🗄 Abgelegt“ mit Link und Zielordner.
+5. **Gedächtnis aktualisieren:** Neues Google Doc `Tagesbuddy – Gedächtnis` im
    Ordner `Tagesbuddy` nach [`../vorlagen/gedaechtnis.md`](../vorlagen/gedaechtnis.md)
    anlegen (Text-Upload, **ohne 4-Byte-Emojis**). Danach die vorherige Version
    in den Papierkorb legen.
-5. **Briefing archivieren:** Google Doc `Briefing JJJJ-MM-TT` im Unterordner
+6. **Briefing archivieren:** Google Doc `Briefing JJJJ-MM-TT` im Unterordner
    `Briefings` anlegen.
 
 ## 4. Benachrichtigen
