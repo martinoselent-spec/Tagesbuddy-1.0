@@ -113,6 +113,11 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
   dass er als Push-Nachricht taugt, z. B. „🔴 Heute: Anwaltstermin 10:30;
   Frist Widerspruch morgen“.
 
+## 4b. App-Daten
+Nach dem Versand die Datei `Tagesbuddy – App-Daten.json` für die Android-App in
+den Tagesbuddy-Ordner schreiben, alte Versionen in den Papierkorb. Format und
+Upload-Regeln: [`../vorlagen/app-daten.md`](../vorlagen/app-daten.md).
+
 ## 5. Abschluss
 Kurze Zusammenfassung als Antwort: was gelesen, was angelegt (Kalender,
 Entwürfe, Dokumente), was auffällig war. Keine privaten Inhalte ins Repo
