@@ -14,10 +14,6 @@ Es gibt zwei Varianten, die dasselbe Gedächtnis in Google Drive nutzen:
 | Konten | Connectoren (Gmail, Outlook, Kalender, Drive) | Google-API; Outlook per Weiterleitung an Gmail |
 | Stärke | versteht auch komplizierte Schreiben sehr gut | unabhängig; strenge Code-Prüfung jeder Frist |
 
-Dazu gibt es eine **Android-App** ([`app/`](app/README.md), gebaut mit Expo). Sie
-zeigt das Briefing der Cloud-Variante übersichtlich auf dem Handy, mit Termin-Liveansicht
-aus dem Google Kalender und Aktualisieren beim Öffnen oder per Button.
-
 > Lass immer nur **eine** Variante täglich laufen, sonst überschreiben sie sich
 > gegenseitig das Gedächtnis.
 
