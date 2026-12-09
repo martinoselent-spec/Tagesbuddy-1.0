@@ -1,4 +1,4 @@
-# Routine: Morgen-Briefing (täglich 6:35 Europe/Berlin)
+# Routine: Morgen-Briefing (täglich 5:20 Europe/Berlin, Briefing gegen 5:30)
 
 Diese Datei beschreibt, was die geplante Aufgabe jeden Morgen tut. Der Text der
 geplanten Aufgabe selbst ist eine Kopie dieser Schritte, ergänzt um die private
