@@ -116,8 +116,10 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
    (Mail-PDFs, Anhänge, Dokument-Kopien), wird zusätzlich mit demselben Namen in den
    OneDrive-Ordner **„NAS-Inbox“** hochgeladen (`sharepoint_upload_file`, höchstens
    10 MB pro Datei, vorhandene Dateien werden nicht überschrieben). Das NAS des Nutzers
-   holt diesen Ordner per OneDrive-Synchronisation nach `/Inbox`. Eine Cloud-Sitzung
-   kommt nicht ins Heimnetz. Wichtig: Heruntergeladene Dateien vor dem Upload in einen
+   holt diesen Ordner nach `/Inbox`. Eine Cloud-Sitzung kommt nicht ins Heimnetz. NAS
+   ohne eigene OneDrive-Synchronisation (z. B. Buffalo LinkStation 200er): Ein Windows-PC mit
+   OneDrive-App kopiert neue Dateien alle 15 Minuten aufs NAS, siehe
+   [`../werkzeuge/nas_inbox.ps1`](../werkzeuge/nas_inbox.ps1). Wichtig: Heruntergeladene Dateien vor dem Upload in einen
    eigenen Arbeitsordner kopieren, denn Dateiverweise auf den Ordner mit den
    Tool-Ergebnissen werden abgelehnt.
 5. **Gedächtnis aktualisieren:** Neues Google Doc `Tagesbuddy – Gedächtnis` im

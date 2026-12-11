@@ -60,6 +60,12 @@ Morgen von selbst läuft.
 - **Mail mit Anhang ablegen:** In Gmail das Label **„Ablegen“** vergeben oder in Outlook
   die Mail in den Ordner **„Ablegen“** verschieben. Beim nächsten Morgenlauf landet sie
   als PDF samt Anhängen in der sortierten Ablage, danach steht sie auf „Abgelegt“.
+- **Kopie aufs NAS:** Alles Abgelegte landet zusätzlich im OneDrive-Ordner „NAS-Inbox“.
+  Ein Windows-PC mit der OneDrive-App kopiert es alle 15 Minuten nach `\\<NAS>\Inbox`.
+  Einmalig einrichten:
+  `powershell -ExecutionPolicy Bypass -File nas_inbox.ps1 -Einrichten -Ziel "\\<NAS-Name>\Inbox"`
+  (Skript: [`werkzeuge/nas_inbox.ps1`](werkzeuge/nas_inbox.ps1)). Kopiert wird nur, es wird
+  nie etwas überschrieben oder gelöscht.
 - **Etwas merken lassen:** Schreib es in `Tagesbuddy – Meine Notizen` in Drive,
   z. B. `Bis 15.12. Steuererklärung abgeben` – beim nächsten Lauf wird daraus
   eine Aufgabe mit Frist und Kalendererinnerung.
