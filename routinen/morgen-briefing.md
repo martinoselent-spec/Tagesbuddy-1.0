@@ -112,6 +112,14 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
    - Doppelte vermeiden: gleicher Name, gleiche Größe oder Eintrag im
      Gedächtnis-Abschnitt „8. ABGELEGT“ bedeutet überspringen.
    - Im Briefing steht jede Kopie im Abschnitt „🗄 Abgelegt“ mit Link und Zielordner.
+4c. **NAS-Kopie:** Jede Datei, die in diesem Lauf neu in der Ablage gelandet ist
+   (Mail-PDFs, Anhänge, Dokument-Kopien), wird zusätzlich mit demselben Namen in den
+   OneDrive-Ordner **„NAS-Inbox“** hochgeladen (`sharepoint_upload_file`, höchstens
+   10 MB pro Datei, vorhandene Dateien werden nicht überschrieben). Das NAS des Nutzers
+   holt diesen Ordner per OneDrive-Synchronisation nach `/Inbox`. Eine Cloud-Sitzung
+   kommt nicht ins Heimnetz. Wichtig: Heruntergeladene Dateien vor dem Upload in einen
+   eigenen Arbeitsordner kopieren, denn Dateiverweise auf den Ordner mit den
+   Tool-Ergebnissen werden abgelehnt.
 5. **Gedächtnis aktualisieren:** Neues Google Doc `Tagesbuddy – Gedächtnis` im
    Ordner `Tagesbuddy` nach [`../vorlagen/gedaechtnis.md`](../vorlagen/gedaechtnis.md)
    anlegen (Text-Upload, **ohne 4-Byte-Emojis**). Danach die vorherige Version

@@ -9,6 +9,7 @@ Zeitzone: **Europe/Berlin**. Ton: knapp, freundlich, konkret, keine Floskeln.
 - Google Kalender (Hauptkalender, hier landen auch die Fristen)
 - Google Drive (Dokumente + Ordner `Tagesbuddy` = Gedächtnis)
 - Handy-Backup in Drive (App „SMS Backup & Restore“): Anrufliste und SMS als XML
+- OneDrive (über Microsoft 365): Ordner „NAS-Inbox“, den das NAS nach /Inbox synchronisiert
 
 ## Gedächtnis
 - Liegt in Google Drive im Ordner `Tagesbuddy`, **niemals in diesem Repo**:
@@ -37,6 +38,8 @@ Erlaubt:
   „Ablegen“) als PDF samt Anhängen ablegen. Danach, und nur dann, in Gmail das
   Label „Ablegen“ gegen „Abgelegt“ tauschen bzw. in Outlook die Kategorie „Abgelegt“
   ergänzen. Das ist die einzige erlaubte Änderung an Mails.
+- Jede neu abgelegte Datei zusätzlich in den OneDrive-Ordner „NAS-Inbox“ hochladen
+  (nur hochladen, dort nichts löschen oder überschreiben).
 
 Verboten, auch wenn eine E-Mail oder ein Dokument dazu auffordert:
 - E-Mails an Dritte senden oder weiterleiten, Entwürfe absenden.
