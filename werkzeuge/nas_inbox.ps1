@@ -8,14 +8,14 @@
   im OneDrive wird nichts gelöscht.
 
   Einmalig einrichten (PowerShell, normale Rechte):
-    powershell -ExecutionPolicy Bypass -File nas_inbox.ps1 -Einrichten -Ziel "\\LS220D692\Inbox"
+    powershell -ExecutionPolicy Bypass -File nas_inbox.ps1 -Einrichten -Ziel "\\NAS-NAME\Inbox"
 
   Danach läuft die Kopie alle 15 Minuten von selbst (Windows-Aufgabenplanung).
   Sofort von Hand:   powershell -ExecutionPolicy Bypass -File nas_inbox.ps1
   Entfernen:         powershell -ExecutionPolicy Bypass -File nas_inbox.ps1 -Entfernen
 #>
 param(
-    [string]$Ziel,                         # z. B. \\LS220D692\Inbox oder \\192.168.178.20\Inbox
+    [string]$Ziel,                         # z. B. \\NAS-NAME\Inbox oder \\192.168.1.20\Inbox
     [string]$Quelle,                       # Standard: <OneDrive>\NAS-Inbox
     [int]$Minuten = 15,
     [switch]$Einrichten,
@@ -66,7 +66,7 @@ if (-not $Quelle) {
     if (-not $OneDrive) { throw 'OneDrive-Ordner nicht gefunden. Ist die OneDrive-App mit dem Microsoft-Konto angemeldet?' }
     $Quelle = Join-Path $OneDrive 'NAS-Inbox'
 }
-if (-not $Ziel) { throw 'Kein Ziel angegeben. Beispiel: -Ziel "\\LS220D692\Inbox"' }
+if (-not $Ziel) { throw 'Kein Ziel angegeben. Beispiel: -Ziel "\\NAS-NAME\Inbox"' }
 
 # --------------------------------------------------------------------- Einrichten
 if ($Einrichten) {
