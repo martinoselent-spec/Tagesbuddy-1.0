@@ -80,7 +80,22 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
    Outlook `outlook_create_reply_draft`). Kurz, höflich, Sie-Form, mit
    Platzhaltern `[…]` für alles, was der Nutzer selbst entscheiden muss.
    **Niemals absenden.**
-4. **Ablage:** Neue Dokumente werden als **Kopie** in die bestehende sortierte
+4. **Markierte Mails ablegen:** Der Nutzer markiert Mails in Gmail mit dem Label
+   **„Ablegen“** oder verschiebt sie in Outlook in den Ordner **„Ablegen“**. Pro Mail
+   (höchstens 15 pro Lauf):
+   - Die Mail wird als **PDF** gespeichert, mit Kopfblock (Von, An, Datum, Betreff,
+     Anhänge). Das macht [`../werkzeuge/mail_als_pdf.js`](../werkzeuge/mail_als_pdf.js)
+     (Node + Playwright, **ohne JavaScript und ohne Netzwerk**, damit keine Zählpixel
+     geladen werden).
+   - **Anhänge** werden als Originaldateien gespeichert: Gmail mit
+     `download_gmail_attachment`, Outlook mit `read_resource` und `?as=file`. Eingebettete
+     Logos und `.ics`-Dateien werden ausgelassen.
+   - Alles landet im passenden Ordner der sortierten Ablage, mit gemeinsamer Vorsilbe
+     `JJJJ-MM-TT <Absender> – <Betreff>`, damit es beieinander liegt.
+   - Erst nach erfolgreichem Upload: in Gmail Label „Ablegen“ gegen „Abgelegt“ tauschen,
+     in Outlook die Kategorie „Abgelegt“ ergänzen (nicht verschieben). Bei Fehlern
+     bleibt die Markierung, und das Briefing nennt den Grund unter ⚠️.
+4b. **Ablage:** Neue Dokumente werden als **Kopie** in die bestehende sortierte
    Ablage des Nutzers in Drive gelegt (höchstens 15 pro Lauf). Originale werden nie
    verschoben, umbenannt oder gelöscht.
    - Quellen:

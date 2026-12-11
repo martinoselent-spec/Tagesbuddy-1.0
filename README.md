@@ -57,6 +57,9 @@ Morgen von selbst läuft.
 ## Benutzen
 
 - **Automatisch:** Jeden Morgen um 5:20 Uhr (Europe/Berlin) startet die geplante Aufgabe „Tagesbuddy Morgen-Briefing“. Gegen 5:30 Uhr ist das Briefing per Mail und Push da.
+- **Mail mit Anhang ablegen:** In Gmail das Label **„Ablegen“** vergeben oder in Outlook
+  die Mail in den Ordner **„Ablegen“** verschieben. Beim nächsten Morgenlauf landet sie
+  als PDF samt Anhängen in der sortierten Ablage, danach steht sie auf „Abgelegt“.
 - **Etwas merken lassen:** Schreib es in `Tagesbuddy – Meine Notizen` in Drive,
   z. B. `Bis 15.12. Steuererklärung abgeben` – beim nächsten Lauf wird daraus
   eine Aufgabe mit Frist und Kalendererinnerung.
