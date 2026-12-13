@@ -65,6 +65,12 @@ Erledigtes erkennen: Wenn eine gesendete Mail, ein Kalendereintrag oder eine
 Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
 
 ## 3. Handeln (nur erlaubte Aktionen)
+**Pflicht und zuerst:** Die Ablage-Schritte 4, 4b und 4c laufen in **jedem** Lauf vor
+allen anderen Schritten. Sie dürfen nicht übersprungen oder „auf den nächsten Lauf“
+verschoben werden. Gibt es markierte Mails, werden in jedem Lauf welche abgelegt.
+Nur ein technischer Fehler erlaubt einen Abbruch, mit Grund unter ⚠️. Als erledigt
+gilt nur, was eine Tool-Antwort bestätigt hat.
+
 1. **Fristen → Google Kalender:** Für jede neue Frist mit Datum zuerst per
    `search_events` nach `⏰ Frist` + Stichwort suchen, damit nichts doppelt
    angelegt wird. Fehlt sie, einen ganztägigen Termin anlegen:
@@ -82,7 +88,7 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
    **Niemals absenden.**
 4. **Markierte Mails ablegen:** Der Nutzer markiert Mails in Gmail mit dem Label
    **„Ablegen“** oder verschiebt sie in Outlook in den Ordner **„Ablegen“**. Pro Mail
-   (höchstens 15 pro Lauf):
+   (höchstens 10 pro Lauf, älteste zuerst):
    - Die Mail wird als **PDF** gespeichert, mit Kopfblock (Von, An, Datum, Betreff,
      Anhänge). Das macht [`../werkzeuge/mail_als_pdf.js`](../werkzeuge/mail_als_pdf.js)
      (Node + Playwright, **ohne JavaScript und ohne Netzwerk**, damit keine Zählpixel
@@ -122,6 +128,10 @@ Notiz zeigt, dass eine Aufgabe erledigt ist, diese als erledigt markieren.
    [`../werkzeuge/nas_inbox.ps1`](../werkzeuge/nas_inbox.ps1). Wichtig: Heruntergeladene Dateien vor dem Upload in einen
    eigenen Arbeitsordner kopieren, denn Dateiverweise auf den Ordner mit den
    Tool-Ergebnissen werden abgelehnt.
+   - „NAS: ja“ im Gedächtnis nur setzen, wenn die Antwort „File uploaded“ oder
+     „existiert schon“ lautet. Sonst „NAS: nein“. Diese Einträge holt jeder Lauf nach
+     (höchstens 20). Das Briefing nennt die genaue Zahl hochgeladener und
+     fehlgeschlagener Dateien.
 5. **Gedächtnis aktualisieren:** Neues Google Doc `Tagesbuddy – Gedächtnis` im
    Ordner `Tagesbuddy` nach [`../vorlagen/gedaechtnis.md`](../vorlagen/gedaechtnis.md)
    anlegen (Text-Upload, **ohne 4-Byte-Emojis**). Danach die vorherige Version
